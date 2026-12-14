@@ -22,3 +22,7 @@ Más rendszeren a forrás CPython 3.14 virtuális környezetből indítható. A 
 Az ügyek és az érzékeny értékek helyben, a `.local` alatt tárolódnak. A helyi ügytár nem alkalmazásszinten titkosított. Külső szolgáltató csak a külön jóváhagyott, kezelt kérés külön küldési lépésében kap tartalmat. Bírálói próbához használj szintetikus adatokat. A modellválasz helyességét a felhasználó ellenőrzi.
 
 Szerzőségi információ: [NOTICE.md](NOTICE.md). A repó jelenleg nem ad külön nyílt forrású felhasználási licencet.
+
+## Szakdolgozati mellékletek
+
+A szakdolgozathoz tartozó külön projektanyagok a [mellékletjegyzékből](docs/szakdolgozat/README.md) érhetők el.
